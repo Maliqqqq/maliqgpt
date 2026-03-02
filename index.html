@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>MaliqGPT</title>
+
+  <!-- Poppins Bold -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #111;
+    }
+
+    .wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 30%;
+      height: 70px;
+      background: #09090B;
+      z-index: 9999;
+
+      display: flex;
+      align-items: center;
+      justify-content: left;
+
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: #fff;
+      letter-spacing: 1px;
+
+      pointer-events: auto; /* INI YANG BIKIN GA TEMBUS */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <iframe src="https://shadcn-chatbot-kit.vercel.app/demo"></iframe>
+    <div class="overlay" style="padding: 0 32px;">
+  MaliqGPT
+  </div>
+  </div>
+
+</body>
+</html>
